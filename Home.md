@@ -1,8 +1,3 @@
-
-Compton telescopes are sensitive to polarization because photons are more likely to Compton scatter in a direction perpendicular to their electric field vector, making Compton telescopes sensitive to polarization. The Klein-Nishina equation, which describes the differential cross-section, or likelihood, of photons scattering with free electrons               
-$$\frac{d\sigma}{d\Omega} = \frac{r_0^2}{2} \left( \frac{E^\prime}{E_\gamma} \right)^2 \left( \frac{E_\gamma}{E^\prime} + \frac{E^\prime}{E_\gamma} - 2\sin^2{\phi}cos^2{\eta} \right)$$        
-demonstrates this, where $r_0$ is the classical electron radius, $E_\gamma$ is the energy of the incoming photon, $E^\prime$ is the energy of the Compton-scattered photon, and $\eta$ is the scattering angle measured with respect to the incoming photon's electric field vector. The cross-section is maximized when the scattering angle is perpendicular to the photon's electric field vector ($\eta=90^\circ$) and minimized when the scattering angle is parallel to the electric field vector ($\eta=0^\circ$).      
-
 ## Stokes Parameters Method      
 
 The Stokes parameters are a convenient and powerful way to characterize the polarization state of electromagnetic radiation, particularly for linear polarization. By definition, they describe the intensity and polarization of a beam through four quantities: I, Q, U, and V. For linear polarization, the parameters Q and U contain the essential information about the polarization direction and fraction, while V captures the circular polarization component (which is often negligible in many astrophysical scenarios).
